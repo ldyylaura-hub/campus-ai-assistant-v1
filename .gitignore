@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# System
+.DS_Store
+.vscode/
+
+# Project specific
+rag_project/uploads/
+rag_project/cloudflared
+rag_project/cloudflared-darwin-arm64.tgz
+rag_project/test
+rag_project/test.dSYM/
+*.o
+*.out
